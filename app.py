@@ -24,7 +24,7 @@ if prompt:
 
     with st.chat_message("assistant"):
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=st.session_state.messages
         )
         reply = response.choices[0].message.content
